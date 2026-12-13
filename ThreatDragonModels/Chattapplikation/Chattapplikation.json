@@ -714,17 +714,17 @@
                   "score": ""
                 },
                 {
-                  "id": "e2cc4e69-b135-43ea-abe2-daa7c69cdb6e",
-                  "title": "Stored XSS via chattmeddelanden",
-                  "status": "Mitigated",
-                  "severity": "High",
-                  "type": "Information disclosure",
-                  "description": "Om en användare glömmer att logga ut från en delad dator kan en annan person öppna applikationen och ta över sessionen eftersom token sparas permanent.",
-                  "mitigation": "Byt från localStorage till sessionStorage samt implementera en automatisk inaktivitetsutloggning efter 15 minuter.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 4,
-                  "score": ""
+                    "id": "e2cc4e69-b135-43ea-abe2-daa7c69cdb6e",
+                    "title": "Obehörig sessionsövertagning på delad dator",
+                    "status": "Mitigated",
+                    "severity": "High",
+                    "type": "Information disclosure",
+                    "description": "Om en användare glömmer att logga ut från en delad dator kan en annan person öppna applikationen och ta över sessionen eftersom token sparas permanent.",
+                    "mitigation": "Byt från localStorage till sessionStorage samt implementera en automatisk inaktivitetsutloggning efter 15 minuter.",
+                    "modelType": "STRIDE",
+                    "new": false,
+                    "number": 4,
+                    "score": ""
                 },
                 {
                   "id": "9012708d-8ee8-4229-a471-0836fb9a666a",
