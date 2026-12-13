@@ -21,136 +21,68 @@
         "cells": [
           {
             "position": {
-              "x": 340,
-              "y": 69.99999999999997
+              "x": 290,
+              "y": 40
             },
             "size": {
-              "width": 110,
-              "height": 130
+              "width": 250,
+              "height": 400
             },
             "attrs": {
-              "text": {
-                "text": "Node.js Server\n"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
+              "headerText": {
+                "text": "Servermiljö (Node.js)"
               }
             },
             "visible": true,
-            "shape": "process",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "56ce90ef-374a-4882-9a39-c84e88ec6caa"
-                },
-                {
-                  "group": "right",
-                  "id": "1be98755-8592-4b9f-86cd-393d94149e0e"
-                },
-                {
-                  "group": "bottom",
-                  "id": "e7542ac8-b74a-4d05-ab45-524b272bcf84"
-                },
-                {
-                  "group": "left",
-                  "id": "7e637082-3cc7-47b1-ad27-65d8b6b05d77"
-                }
-              ]
-            },
-            "id": "2da0fa28-4b92-491a-9c47-68097f04fc11",
-            "zIndex": 2,
+            "shape": "trust-boundary-box",
+            "id": "b1a7c4d2-8e3f-4a1b-9c2d-5e6f7a8b9c01",
+            "zIndex": 1,
             "data": {
-              "type": "tm.Process",
-              "name": "Node.js Server\n",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
-              "threats": []
+              "type": "tm.BoundaryBox",
+              "name": "Servermiljö (Node.js)",
+              "description": "Gräns mellan opålitliga klienter på internet och serverprocesserna Skicka och Hämta.",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
             }
           },
           {
             "position": {
-              "x": 190,
-              "y": 270
+              "x": 640,
+              "y": 120
             },
             "size": {
-              "width": 112.5,
+              "width": 230,
+              "height": 240
+            },
+            "attrs": {
+              "headerText": {
+                "text": "Datalager"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "b2c8d5e3-9f4a-4b2c-8d3e-6f7a8b9c0d02",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Datalager",
+              "description": "Intern förtroendegräns runt minnesdatabasen.",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 60,
+              "y": 110
+            },
+            "size": {
+              "width": 120,
               "height": 60
             },
             "attrs": {
               "text": {
-                "text": "Användare\n"
+                "text": "Avsändare"
               },
               "body": {
                 "stroke": "#333333",
@@ -243,11 +175,11 @@
               ]
             },
             "id": "fcf27a80-56ad-4288-a741-9c7bf1dea954",
-            "zIndex": 3,
+            "zIndex": 2,
             "data": {
               "type": "tm.Actor",
-              "name": "Användare\n",
-              "description": "",
+              "name": "Avsändare",
+              "description": "Användare som skickar chattmeddelanden.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -258,11 +190,368 @@
           },
           {
             "position": {
-              "x": 720,
-              "y": 220
+              "x": 60,
+              "y": 310
             },
             "size": {
               "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Mottagare"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "11111111-aaaa-4bbb-8ccc-000000000001"
+                },
+                {
+                  "group": "right",
+                  "id": "11111111-aaaa-4bbb-8ccc-000000000002"
+                },
+                {
+                  "group": "bottom",
+                  "id": "11111111-aaaa-4bbb-8ccc-000000000003"
+                },
+                {
+                  "group": "left",
+                  "id": "11111111-aaaa-4bbb-8ccc-000000000004"
+                }
+              ]
+            },
+            "id": "a4d9e6f1-2b3c-4d5e-8f6a-1b2c3d4e5f03",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Mottagare",
+              "description": "Användare som hämtar och läser chattmeddelanden.",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 360,
+              "y": 85
+            },
+            "size": {
+              "width": 110,
+              "height": 110
+            },
+            "attrs": {
+              "text": {
+                "text": "Skicka"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "56ce90ef-374a-4882-9a39-c84e88ec6caa"
+                },
+                {
+                  "group": "right",
+                  "id": "1be98755-8592-4b9f-86cd-393d94149e0e"
+                },
+                {
+                  "group": "bottom",
+                  "id": "e7542ac8-b74a-4d05-ab45-524b272bcf84"
+                },
+                {
+                  "group": "left",
+                  "id": "7e637082-3cc7-47b1-ad27-65d8b6b05d77"
+                }
+              ]
+            },
+            "id": "2da0fa28-4b92-491a-9c47-68097f04fc11",
+            "zIndex": 4,
+            "data": {
+              "type": "tm.Process",
+              "name": "Skicka",
+              "description": "Tar emot, validerar och sparar chattmeddelanden på Node.js-servern.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 360,
+              "y": 285
+            },
+            "size": {
+              "width": 110,
+              "height": 110
+            },
+            "attrs": {
+              "text": {
+                "text": "Hämta"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "22222222-bbbb-4ccc-8ddd-000000000001"
+                },
+                {
+                  "group": "right",
+                  "id": "22222222-bbbb-4ccc-8ddd-000000000002"
+                },
+                {
+                  "group": "bottom",
+                  "id": "22222222-bbbb-4ccc-8ddd-000000000003"
+                },
+                {
+                  "group": "left",
+                  "id": "22222222-bbbb-4ccc-8ddd-000000000004"
+                }
+              ]
+            },
+            "id": "c5e0f7a2-3c4d-4e5f-9a7b-2c3d4e5f6a04",
+            "zIndex": 5,
+            "data": {
+              "type": "tm.Process",
+              "name": "Hämta",
+              "description": "Läser sparade meddelanden från databasen och returnerar dem till mottagaren.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 690,
+              "y": 210
+            },
+            "size": {
+              "width": 130,
               "height": 60
             },
             "attrs": {
@@ -363,11 +652,11 @@
               ]
             },
             "id": "e55aa947-ce34-4a36-ba6a-771236932d22",
-            "zIndex": 4,
+            "zIndex": 6,
             "data": {
               "type": "tm.Store",
               "name": "Minnesdatabas",
-              "description": "",
+              "description": "Lagrar skickade chattmeddelanden och chatt-historik.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -400,7 +689,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Sparar eller hämtar data",
+              "name": "Skickar chattmeddelande",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -408,72 +697,8 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Sparar eller hämtar data"
-            ],
-            "id": "c923a84e-df13-4032-b645-f4274b909956",
-            "source": {
-              "x": 450,
-              "y": 160
-            },
-            "target": {
-              "cell": "e55aa947-ce34-4a36-ba6a-771236932d22",
-              "port": "15beaf3a-1950-40d2-9825-ead87c05890c"
-            },
-            "vertices": [
-              {
-                "x": 550,
-                "y": 190
-              },
-              {
-                "x": 570,
-                "y": 200
-              },
-              {
-                "x": 600,
-                "y": 200
-              },
-              {
-                "x": 600,
-                "y": 220
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "chattmeddelande",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
               "threats": [
                 {
                   "id": "1a1f38ea-aa0e-4f11-a5ac-27833c11f0da",
@@ -490,7 +715,7 @@
                 },
                 {
                   "id": "e2cc4e69-b135-43ea-abe2-daa7c69cdb6e",
-                  "title": "New STRIDE threat",
+                  "title": "Stored XSS via chattmeddelanden",
                   "status": "Mitigated",
                   "severity": "High",
                   "type": "Information disclosure",
@@ -523,21 +748,68 @@
               }
             },
             "labels": [
-              "chattmeddelande"
+              "Skickar chattmeddelande"
             ],
             "id": "4f0b7015-5096-4961-8d90-62f7f389259e",
             "source": {
-              "x": 350,
-              "y": 170
+              "cell": "fcf27a80-56ad-4288-a741-9c7bf1dea954",
+              "port": "ce4fed26-4366-4b4a-83a7-a91d0fb11439"
             },
             "target": {
-              "cell": "fcf27a80-56ad-4288-a741-9c7bf1dea954",
-              "port": "037c2886-b18f-4982-a5b5-fd9b91a69c98"
+              "cell": "2da0fa28-4b92-491a-9c47-68097f04fc11",
+              "port": "7e637082-3cc7-47b1-ad27-65d8b6b05d77"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Sparar meddelande",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Sparar meddelande"
+            ],
+            "id": "c923a84e-df13-4032-b645-f4274b909956",
+            "source": {
+              "cell": "2da0fa28-4b92-491a-9c47-68097f04fc11",
+              "port": "1be98755-8592-4b9f-86cd-393d94149e0e"
+            },
+            "target": {
+              "cell": "e55aa947-ce34-4a36-ba6a-771236932d22",
+              "port": "53cf7908-9dba-4c6d-bc69-1f9cc16ed5e7"
             },
             "vertices": [
               {
-                "x": 290,
-                "y": 230
+                "x": 620,
+                "y": 140
               }
             ]
           },
@@ -561,7 +833,59 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Skickar chatt-historik",
+              "name": "Begär chatt-historik",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Begär chatt-historik"
+            ],
+            "id": "f3a1b2c3-4d5e-4f6a-8b7c-3d4e5f6a7b05",
+            "source": {
+              "cell": "a4d9e6f1-2b3c-4d5e-8f6a-1b2c3d4e5f03",
+              "port": "11111111-aaaa-4bbb-8ccc-000000000002"
+            },
+            "target": {
+              "cell": "c5e0f7a2-3c4d-4e5f-9a7b-2c3d4e5f6a04",
+              "port": "22222222-bbbb-4ccc-8ddd-000000000004"
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 295
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Hämtar sparade meddelanden",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -575,21 +899,73 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Skickar chatt-historik"
+              "Hämtar sparade meddelanden"
             ],
-            "id": "227ccfec-4ce6-4d1d-b933-ac3d944046e8",
+            "id": "f4b2c3d4-5e6f-4a7b-9c8d-4e5f6a7b8c06",
             "source": {
-              "x": 300,
-              "y": 300
-            },
-            "target": {
               "cell": "e55aa947-ce34-4a36-ba6a-771236932d22",
               "port": "06091d3e-90f9-4b6c-a7f9-745ccce3b026"
+            },
+            "target": {
+              "cell": "c5e0f7a2-3c4d-4e5f-9a7b-2c3d4e5f6a04",
+              "port": "22222222-bbbb-4ccc-8ddd-000000000002"
             },
             "vertices": [
               {
                 "x": 620,
-                "y": 300
+                "y": 340
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Returnerar chatt-historik",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Returnerar chatt-historik"
+            ],
+            "id": "227ccfec-4ce6-4d1d-b933-ac3d944046e8",
+            "source": {
+              "cell": "c5e0f7a2-3c4d-4e5f-9a7b-2c3d4e5f6a04",
+              "port": "22222222-bbbb-4ccc-8ddd-000000000004"
+            },
+            "target": {
+              "cell": "a4d9e6f1-2b3c-4d5e-8f6a-1b2c3d4e5f03",
+              "port": "11111111-aaaa-4bbb-8ccc-000000000002"
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 385
               }
             ]
           }
